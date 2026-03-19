@@ -2,6 +2,7 @@ import { Download } from 'lucide-react';
 import { WorkExperience } from './WorkExperience';
 
 export function Resume() {
+  const base = import.meta.env.BASE_URL;
   const scrollToSection = (id: string) => {
     const element = document.getElementById(id);
     if (element) {
@@ -117,7 +118,7 @@ export function Resume() {
         {/* Profile Section - Centered */}
         <section className="text-center pb-12 border-b border-gray-200">
           <img
-            src="/public/fresh-profile.jpeg"
+            src={`${base}fresh-profile.jpeg`}
             alt="Fresh Lin Profile"
             className="w-40 h-40 object-cover mx-auto mb-6"
           />
@@ -171,7 +172,7 @@ export function Resume() {
               {/* LUXGEN */}
               <WorkExperience
                 company="納智捷汽車股份有限公司（LUXGEN）"
-                logo="/public/logo-luxgen.jpeg"
+                logo={`${base}logo-luxgen.jpeg`}
                 position="數位行銷管理師"
                 period="七月 2024 - 迄今"
                 location="New Taipei, Taiwan"
@@ -202,17 +203,17 @@ export function Resume() {
                   {
                     title: '新車型上市｜數位購車頁面規劃',
                     highlight: '規劃下訂流程＋追蹤報表，支援迭代優化',
-                    image: '/public/showcase-luxgen-order-flow.jpg'
+                    image: `${base}showcase-luxgen-order-flow.jpg`
                   },
                   {
                     title: '線上試駕流程優化｜去會員化 × 欄位精簡',
                     highlight: '平均報名 14→2.5 小時，會員轉換達 5.0%',
-                    image: '/public/showcase-luxgen-testdrive.jpg'
+                    image: `${base}showcase-luxgen-testdrive.jpg`
                   },
                   {
                     title: 'LUXSHOP｜雙 11／雙 12 檔期活動',
                     highlight: '整合品牌行銷與供應商資源，創造百萬營收',
-                    image: '/public/showcase-luxshop-campaign.jpg'
+                    image: `${base}showcase-luxshop-campaign.jpg`
                   }
                 ]}
               />
@@ -222,7 +223,7 @@ export function Resume() {
               {/* Vocus */}
               <WorkExperience
                 company="新銳數位股份有限公司（方格子 vocus）"
-                logo="/public/logo-vocus.jpeg"
+                logo={`${base}logo-vocus.jpeg`}
                 position="Creator Acquisition & Launch Manager"
                 period="三月 2022 - 十月 2023"
                 location="Remotely"
@@ -253,21 +254,21 @@ export function Resume() {
                   {
                     title: 'Potential IP｜邏輯投資',
                     highlight: '行銷介入後，單月訂閱 GMV 成長 +7,310%',
-                    image: '/public/showcase-vocus-logic-invest.jpg',
+                    image: `${base}showcase-vocus-logic-invest.jpg`,
                     link: 'https://vocus.cc/salon/6453433ffd897800018c4efa/about',
                     linkText: '邏輯投資'
                   },
                   {
                     title: '主題展｜叮咚！你的財務小幫手已上線',
                     highlight: '策劃主題展與流量配置，參展 SKU 平均 GMV 成長 > 200%',
-                    image: '/public/showcase-vocus-financial-event.jpg',
+                    image: `${base}showcase-vocus-financial-event.jpg`,
                     link: 'https://vocus.cc/event/financial-bot',
                     linkText: '叮咚！你的財務小幫手已上線'
                   },
                   {
                     title: 'B2B 異業合作｜方格子 × 臺灣吧《BEERU NFT》',
                     highlight: '打造最有臺味 NFT，預售 30 分鐘內售出目標 50%',
-                    image: '/public/showcase-vocus-beeru-nft.jpg',
+                    image: `${base}showcase-vocus-beeru-nft.jpg`,
                     link: 'https://vocus.cc/vocuverse/collections/BEERU',
                     linkText: 'BEERU NFT'
                   }
@@ -297,7 +298,7 @@ export function Resume() {
               {/* Vpon */}
               <WorkExperience
                 company="Vpon 威朋大數據集團"
-                logo="/public/logo-vpon.jpeg"
+                logo={`${base}logo-vpon.jpeg`}
                 position="Creative Planner"
                 period="十一月 2021 - 二月 2022"
                 location="Taipei, Taiwan"
@@ -319,17 +320,17 @@ export function Resume() {
                   {
                     title: '台灣大幸（加護靈）｜數位行銷提案',
                     highlight: '洞察產品核心價值，將大數據轉化為可落地的投放策略與受眾規劃',
-                    image: '/public/showcase-vpon-kakulym.jpg'
+                    image: `${base}showcase-vpon-kakulym.jpg`
                   },
                   {
                     title: 'ABC-MART｜電商數據解決方案服務提案',
                     highlight: '以 GA4 應用情境切入溝通，整合 TA 定義、策略規劃與成效預估',
-                    image: '/public/showcase-vpon-abcmart.jpg'
+                    image: `${base}showcase-vpon-abcmart.jpg`
                   },
                   {
                     title: '利潔時（杜蕾斯）｜Data Segments 提案',
                     highlight: '運用第三方數據拆解品牌痛點，分析受眾並收斂出高轉換『黃金 TA』',
-                    image: '/public/showcase-vpon-durex.jpg'
+                    image: `${base}showcase-vpon-durex.jpg`
                   }
                 ]}
               />
@@ -339,7 +340,7 @@ export function Resume() {
               {/* Sanmin */}
               <WorkExperience
                 company="三民書局股份有限公司"
-                logo="/public/logo-sanmin.jpeg"
+                logo={`${base}logo-sanmin.jpeg`}
                 position="行銷企劃"
                 period="六月 2020 - 十一月 2021"
                 location="Taipei, Taiwan"
@@ -368,17 +369,17 @@ export function Resume() {
                   {
                     title: '《夢想前場：李洋》｜李洋',
                     highlight: '預購階段即鎖定總印刷量 80% 訂單，並談成 momo／博客來獨家合作版本',
-                    image: '/public/showcase-sanmin-liyang.jpg'
+                    image: `${base}showcase-sanmin-liyang.jpg`
                   },
                   {
                     title: '《與山的一支獨舞》｜林雋',
                     highlight: '素人作家新書上市首週登上博客來分類榜 Top 4，並完成全台巡迴 5 場活動＋2 場展覽落地',
-                    image: '/public/showcase-sanmin-mountain-book.jpg'
+                    image: `${base}showcase-sanmin-mountain-book.jpg`
                   },
                   {
                     title: '《保養，從肌本做起》｜趙昭明',
                     highlight: '聚焦女性／健康媒體投放策略，創造大量 Earned Media 曝光，並與熱門 KOL：Astor、朱家瑜、柳燕、小日刀口 合作宣傳擴散聲量',
-                    image: '/public/showcase-sanmin-skincare-book.jpg'
+                    image: `${base}showcase-sanmin-skincare-book.jpg`
                   }
                 ]}
               />
